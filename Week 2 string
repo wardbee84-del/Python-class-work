@@ -1,0 +1,55 @@
+# # Covert Data Types
+# # Convert Integer to String --> str(int)
+num = 35
+string_num = f"{num}"
+print(string_num)
+
+# #Rule for convert data types is:
+# #newDataType(DataBeConverted)
+# #Convert Integer to Float --- float(int)
+num_int = 96
+num_float = float(num_int)
+print(num_float)
+print(type(num_float))
+
+
+# #Convert String to Integer --> int(str)
+s = "74"
+num = int(s)
+print(num)
+print(type(num))
+
+# #Convert String to Float ---> float(str)
+num_str = 65.43
+num_float = float(num_str)
+print(num_float)
+print(type(num_float))
+
+
+# #Convert Integer to String ---> str(int)
+num = 85
+str_num = f"{num}"
+print(string_num)
+# #Convert Float to String ---> str(float)
+float_number = 22.56
+str_num = str(float_number)
+print(str_num) # 22.56
+print(type(str_num))
+# #Convert Float to Integer --> int(float)
+num = 32.8
+num_float = int(num) # 32
+print()
+
+
+
+#There is a function called input(). It Scans the keyboard
+#from the user.
+# userName = input("Welcome to Bridge App! Whats your name?")
+# print("Hello " +userName)
+#Create an input asking for a number1 then number 2, and convert them to integer
+
+#Print the subtraction of n1 - n2.
+n1 = 70
+n2 = 50
+input = (n1-n2)
+print(n1-n2)
